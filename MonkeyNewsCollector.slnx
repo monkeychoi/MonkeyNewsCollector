@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="MonkeyNewsCollector.Application/MonkeyNewsCollector.Application.csproj" />
+  <Project Path="MonkeyNewsCollector.Contracts/MonkeyNewsCollector.Contracts.csproj" />
+  <Project Path="MonkeyNewsCollector.Domain/MonkeyNewsCollector.Domain.csproj" />
+  <Project Path="MonkeyNewsCollector.Infrastructure/MonkeyNewsCollector.Infrastructure.csproj" />
+  <Project Path="MonkeyNewsCollector.Tests/MonkeyNewsCollector.Tests.csproj" />
+  <Project Path="MonkeyNewsCollector.Viewer/MonkeyNewsCollector.Viewer.csproj" />
+  <Project Path="MonkeyNewsCollector.Worker/MonkeyNewsCollector.Worker.csproj" />
+</Solution>

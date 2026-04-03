@@ -1,0 +1,5 @@
+.vs/
+.dotnet/
+bin/
+obj/
+TestResults/
